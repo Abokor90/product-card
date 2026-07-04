@@ -1,0 +1,104 @@
+#heading {
+    background-color: #5536d3;
+    color: white;
+    width: fit-content;
+    text-align: center;
+    padding: 30px;
+    margin: 0 auto;
+    border: none;
+    border-radius: 10px;
+}
+
+
+.packages {
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.info br {
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    padding: 35px 20px;
+    margin: 20px;
+    width: auto;
+    height: auto;
+    width: 200px;
+    border: 2px solid #edecef;
+    border-radius: 15px;
+    box-shadow: 3px 3px 3px 3px wheat;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+img {
+    width: 70px;
+    text-align: center;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+}
+
+
+.product-price {
+    font-size: 20px;
+    /* font-family: 'Courier New', Courier, monospace; */
+    font-weight: bold;
+}
+
+.product-name {
+    font-weight: bold;
+    color: rgb(124, 80, 22);
+}
+
+.info {
+    font-size: 20px;
+}
+
+
+span {
+    font-size: larger;
+    font-weight: bold;
+}
+
+
+a {
+    width: fit-content;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(246, 158, 158);
+    color: black;
+    padding: 10px;
+    /* margin: 20px; */
+    font-weight: bold;
+    text-decoration: none;
+   
+}
+
+
+a:hover {
+    background-color: #5536d3;
+    color: beige;
+    transform: translate(-10px);
+}
